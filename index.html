@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Almanelo</title>
+<meta name="description" content="As 333 criaturas do Elo Selvagem, com foto normal e luminosa, status, golpes e evoluções.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b1020">
+<meta property="og:title" content="Almanelo">
+<meta property="og:description" content="As 333 criaturas do Elo Selvagem, com foto normal e luminosa, status, golpes e evoluções.">
+<meta property="og:image" content="https://zaionluz.github.io/almanelo/capa.jpg">
+<meta property="og:url" content="https://zaionluz.github.io/almanelo/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Almanelo</h1>
+    <p id="conta" aria-live="polite">Carregando criaturas</p>
+  </header>
+  <div class="filtros">
+    <label class="busca"><span id="lupa"></span><input id="busca" type="search" placeholder="Nome, golpe ou animal" aria-label="Buscar criatura" autocomplete="off"></label>
+    <div class="els" id="els" role="group" aria-label="Filtrar por elemento"></div>
+    <div class="sel">
+      <select id="ilha" aria-label="Ilha"><option value="">Todas as ilhas</option></select>
+      <select id="rar" aria-label="Raridade"><option value="">Toda raridade</option></select>
+      <select id="est" aria-label="Estágio"><option value="">Todo estágio</option><option value="1">Estágio 1</option><option value="2">Estágio 2</option><option value="3">Estágio 3</option><option value="u">Não evolui</option></select>
+      <select id="ordem" aria-label="Ordenar"></select>
+    </div>
+  </div>
+  <div id="grade"></div>
+  <p id="vazio" hidden>Nenhuma criatura com esses filtros. <button id="limpar" class="bt">Limpar filtros</button></p>
+</main>
+<aside id="ficha" aria-label="Ficha da criatura"></aside>
+<section id="equipe" aria-label="Sua equipe" hidden></section>
+<button id="barra" aria-label="Abrir sua equipe"></button>
+<script src="icones.js"></script>
+<script src="almanelo.js"></script>
+</body>
+</html>
